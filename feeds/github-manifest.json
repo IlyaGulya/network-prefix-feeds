@@ -8,13 +8,13 @@
     },
     "github-actions-macos-ipv4.txt": {
       "category": "actions_macos",
-      "count": 8,
+      "count": 24,
       "family": "ipv4",
       "provider": "github"
     },
     "github-all-ipv4.txt": {
       "category": "all",
-      "count": 6036,
+      "count": 6043,
       "family": "ipv4",
       "provider": "github"
     },
@@ -91,7 +91,7 @@
       "provider": "github"
     }
   },
-  "generated_at_utc": "2026-12-11T18:07:12+00:00",
+  "generated_at_utc": "2026-12-12T16:52:05+00:00",
   "sources": {
     "github_meta_api": "https://api.github.com/meta"
   }
