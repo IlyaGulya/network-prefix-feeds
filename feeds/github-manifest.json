@@ -14,7 +14,7 @@
     },
     "github-all-ipv4.txt": {
       "category": "all",
-      "count": 6203,
+      "count": 6206,
       "family": "ipv4",
       "provider": "github"
     },
@@ -50,7 +50,7 @@
     },
     "github-github-enterprise-importer-ipv4.txt": {
       "category": "github_enterprise_importer",
-      "count": 6,
+      "count": 12,
       "family": "ipv4",
       "provider": "github"
     },
@@ -91,7 +91,7 @@
       "provider": "github"
     }
   },
-  "generated_at_utc": "2026-12-16T13:26:52+00:00",
+  "generated_at_utc": "2026-12-17T08:24:24+00:00",
   "sources": {
     "github_meta_api": "https://api.github.com/meta"
   }
