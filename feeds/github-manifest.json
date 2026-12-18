@@ -14,7 +14,7 @@
     },
     "github-all-ipv4.txt": {
       "category": "all",
-      "count": 6206,
+      "count": 6208,
       "family": "ipv4",
       "provider": "github"
     },
@@ -32,19 +32,19 @@
     },
     "github-copilot-ipv4.txt": {
       "category": "copilot",
-      "count": 104,
+      "count": 106,
       "family": "ipv4",
       "provider": "github"
     },
     "github-core-ipv4.txt": {
       "category": "core",
-      "count": 190,
+      "count": 192,
       "family": "ipv4",
       "provider": "github"
     },
     "github-git-ipv4.txt": {
       "category": "git",
-      "count": 133,
+      "count": 135,
       "family": "ipv4",
       "provider": "github"
     },
@@ -80,18 +80,18 @@
     },
     "github-shared-ingress-ipv4.txt": {
       "category": "shared_ingress",
-      "count": 99,
+      "count": 101,
       "family": "ipv4",
       "provider": "github"
     },
     "github-web-ipv4.txt": {
       "category": "web",
-      "count": 113,
+      "count": 115,
       "family": "ipv4",
       "provider": "github"
     }
   },
-  "generated_at_utc": "2026-12-17T08:24:24+00:00",
+  "generated_at_utc": "2026-12-18T08:11:32+00:00",
   "sources": {
     "github_meta_api": "https://api.github.com/meta"
   }
